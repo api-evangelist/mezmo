@@ -72,7 +72,7 @@ Mezmo is an observability platform for logs and telemetry pipelines. Its API cov
 
 Everything profiled for Mezmo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mezmo/](https://apis.io/providers/mezmo/)** — or go straight to one of the APIs or properties below.
 
-### APIs (18)
+### APIs (51)
 
 - [Mezmo Agent (logdna-agent-v2)](https://apis.io/apis/mezmo/mezmo-agent/) — Open-source Rust log collection agent (logdna-agent-v2). Tails files, journald, and Kubernetes pod logs and ships to Mezmo's ingestion endpoint. MIT-licensed.
 - [AURA Agent Framework](https://apis.io/apis/mezmo/mezmo-aura/) — Mezmo's open-source agentic orchestration framework. Apache 2.0 Rust framework for composing AI agents from declarative TOML config, with MCP tool…
@@ -91,7 +91,40 @@ Everything profiled for Mezmo is published on APIs.io rather than in this reposi
 - [Mezmo Sources API](https://apis.io/apis/mezmo/mezmo-sources-api/) — The Sources API from Mezmo — 2 operation(s) for sources.
 - [Mezmo Suspension API](https://apis.io/apis/mezmo/mezmo-suspension-api/) — The Suspension API from Mezmo — 4 operation(s) for suspension.
 - [Mezmo Tasks API](https://apis.io/apis/mezmo/mezmo-tasks-api/) — The Tasks API from Mezmo — 2 operation(s) for tasks.
-- [Mezmo Audit Events API](https://apis.io/apis/mezmo/mezmo-audit-events-api/) — The Audit Events API from Mezmo — 1 operation(s) for audit events.
+- [Mezmo Access Token API](https://apis.io/apis/mezmo/mezmo-access-token-api/) — Access token management endpoints
+- [Mezmo Account API](https://apis.io/apis/mezmo/mezmo-account-api/) — Platform account endpoints
+- [Mezmo Alerting API](https://apis.io/apis/mezmo/mezmo-alerting-api/) — API to control alerts on pipelines
+- [Mezmo Archiving API](https://apis.io/apis/mezmo/mezmo-archiving-api/) — >*Authentication*: You can find instructions on authentication [here](/log-analysis-api/ref#authentication). The LogDNA Archiving API enables you to…
+- [Mezmo Board API](https://apis.io/apis/mezmo/mezmo-board-api/) — >*Authentication*: You can find instructions on authentication [here](/log-analysis-api/ref#authentication). The LogDNA's API's Board endpoints are used to…
+- [Mezmo Configuration API](https://apis.io/apis/mezmo/mezmo-configuration-api/) — >*Authentication*: You can find instructions on authentication [here](/log-analysis-api/ref#authentication). The LogDNA API's Configuration endpoints are…
+- [Mezmo Data Classification & Profiling API](https://apis.io/apis/mezmo/mezmo-data-classification-profiling-api/) — API for classifying and profiling data
+- [Mezmo Edge - Local Deploy API](https://apis.io/apis/mezmo/mezmo-edge-local-deploy-api/) — User routes that are available to use with local Edge instances
+- [Mezmo Enterprise API](https://apis.io/apis/mezmo/mezmo-enterprise-api/) — Routes for management enterprise level resources
+- [Mezmo Enterprise v1 API](https://apis.io/apis/mezmo/mezmo-enterprise-v1-api/) — Legacy enterprise management endpoints, superseded by the Enterprise API.
+- [Mezmo Groups API](https://apis.io/apis/mezmo/mezmo-groups-api/) — Manage log groups that scope which data is accessible to members in that group.
+- [Mezmo Incident Mode API](https://apis.io/apis/mezmo/mezmo-incident-mode-api/) — Change or read state of pipeline (incident mode on/off)
+- [Mezmo Index Rate Alert API](https://apis.io/apis/mezmo/mezmo-index-rate-alert-api/) — Configure alerts that fire when the log index rate crosses a threshold.
+- [Mezmo Ingestion API](https://apis.io/apis/mezmo/mezmo-ingestion-api/) — Ingestion API
+- [Mezmo Investigation API](https://apis.io/apis/mezmo/mezmo-investigation-api/) — Routes related to AI investigations
+- [Mezmo Keys API](https://apis.io/apis/mezmo/mezmo-keys-api/) — Create and manage ingestion and service keys for an account.
+- [Mezmo Log Volume Reduction API](https://apis.io/apis/mezmo/mezmo-log-volume-reduction-api/) — CRUD operations for log volume reduction
+- [Mezmo Members API](https://apis.io/apis/mezmo/mezmo-members-api/) — Manage organization members, their roles, and RBAC group assignments.
+- [Mezmo Parsing Template API](https://apis.io/apis/mezmo/mezmo-parsing-template-api/) — Manage custom log parsing templates.
+- [Mezmo Pipeline API](https://apis.io/apis/mezmo/mezmo-pipeline-api/) — Manage account-wide pipeline settings and control pipeline processing.
+- [Mezmo Pipeline Export API](https://apis.io/apis/mezmo/mezmo-pipeline-export-api/) — Export pipeline to terraform
+- [Mezmo Pipeline Management API](https://apis.io/apis/mezmo/mezmo-pipeline-management-api/) — CRUD Operations for pipeline
+- [Mezmo Pipeline Nodes API](https://apis.io/apis/mezmo/mezmo-pipeline-nodes-api/) — CRUD operations for sources, processors, and destinations
+- [Mezmo Processor Groups API](https://apis.io/apis/mezmo/mezmo-processor-groups-api/) — CRUD operations for Processor Groups
+- [Mezmo Role API](https://apis.io/apis/mezmo/mezmo-role-api/) — Role and permission management
+- [Mezmo Sampling and Simulation API](https://apis.io/apis/mezmo/mezmo-sampling-and-simulation-api/) — Create samples of data and run them through a simulated pipeline without affecting your published pipeline
+- [Mezmo Screens API](https://apis.io/apis/mezmo/mezmo-screens-api/) — Create and manage custom UI layouts for display on large format screens.
+- [Mezmo Service Account API](https://apis.io/apis/mezmo/mezmo-service-account-api/) — Service account management
+- [Mezmo Shared Sources API](https://apis.io/apis/mezmo/mezmo-shared-sources-api/) — Create and manage sources for use across multiple pipelines
+- [Mezmo Suspensions API](https://apis.io/apis/mezmo/mezmo-suspensions-api/) — >*Authentication*: You can find instructions on authentication [here](/log-analysis-api/ref#authentication). The LogDNA Start/Stop Ingestion API allows…
+- [Mezmo Usage v1 API](https://apis.io/apis/mezmo/mezmo-usage-v1-api/) — >*Authentication*: You can find instructions on authentication [here](/log-analysis-api/ref#authentication). The Usage API provides endpoints for retrieving…
+- [Mezmo Usage v2 API](https://apis.io/apis/mezmo/mezmo-usage-v2-api/) — >*Authentication*: You can find instructions on authentication [here](/log-analysis-api/ref#authentication). The Usage API provides endpoints for retrieving…
+- [Mezmo User API](https://apis.io/apis/mezmo/mezmo-user-api/) — User and access control management
+- [Mezmo Audit Events API](https://apis.io/apis/mezmo/mezmo-audit-events-api/) — The Audit Events API from Mezmo, for audit events.
 
 ### Published properties
 
@@ -110,12 +143,25 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Mezmo Agentic Access](https://apis.io/agentic-access/mezmo/mezmo-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (15)
 
 The data models the API reads and writes.
 
+- [EdgeClient](https://apis.io/schemas/mezmo/mezmo-edge-client/)
+- [ExclusionRule](https://apis.io/schemas/mezmo/mezmo-exclusion-rule/)
+- [ExportPage](https://apis.io/schemas/mezmo/mezmo-export-page/)
+- [Heartbeat](https://apis.io/schemas/mezmo/mezmo-heartbeat/)
+- [IngestAck](https://apis.io/schemas/mezmo/mezmo-ingest-ack/)
+- [IngestBatch](https://apis.io/schemas/mezmo/mezmo-ingest-batch/)
+- [IngestionStatus](https://apis.io/schemas/mezmo/mezmo-ingestion-status/)
 - [Mezmo Log Line](https://apis.io/schemas/mezmo/mezmo-log-line/)
 - [Mezmo Pipeline](https://apis.io/schemas/mezmo/mezmo-pipeline/)
+- [PipelineInput](https://apis.io/schemas/mezmo/mezmo-pipeline-input/)
+- [PipelineNodeInput](https://apis.io/schemas/mezmo/mezmo-pipeline-node-input/)
+- [PresetAlert](https://apis.io/schemas/mezmo/mezmo-preset-alert/)
+- [PresetAlertInput](https://apis.io/schemas/mezmo/mezmo-preset-alert-input/)
+- [Profile](https://apis.io/schemas/mezmo/mezmo-profile/)
+- [SampleRequest](https://apis.io/schemas/mezmo/mezmo-sample-request/)
 
 #### JSON-LD (1)
 
@@ -199,23 +245,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.mezmo.com/)
 - [Documentation](https://docs.mezmo.com/)
+- [Getting started](https://docs.mezmo.com/aura/quickstart)
 - [Pricing](https://www.mezmo.com/pricing)
+- [Support](https://support.mezmo.com/en/)
 - [Changelog](https://www.mezmo.com/changelog)
 - [Blog](https://www.mezmo.com/blog)
+- [Compliance](https://www.mezmo.com/compliance-security)
+- [Terms of service](https://www.mezmo.com/terms-of-service)
+- [Privacy policy](https://www.mezmo.com/privacy-policy)
+- [GitHub](https://github.com/mezmo)
 - [Status](https://status.mezmo.com/)
 
 ## API Evangelist rating
 
-**Kin Score 45.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 52.1 |
+| Discoverability | 71.7 |
+| Contract quality | 56.7 |
 | Contract governance | 27.3 |
-| Operational transparency | 44.7 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 58.3 |
-| Access clarity | 23.7 |
+| Access clarity | 19.1 |
 
 **Agent readiness 27.1** — agent-aware
 
@@ -242,8 +294,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mezmo/](https://apis.io/providers/mezmo/).
 
