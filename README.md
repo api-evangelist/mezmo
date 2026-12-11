@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Mezmo is an observability platform for logs and telemetry pipelines. Its API covers log ingestion and export, telemetry pipelines and destinations, alerts, audit events, classification, deployments and OpenTelemetry-based collection.
+Mezmo is an observability platform that helps teams scale production work with AI‑driven agentic SRE. It provides a unified telemetry pipeline for logs, metrics, and traces, supporting ingestion, export, alerts, audit events, classification, and OpenTelemetry‑based collection. The platform includes the open‑source AURA framework for building AI agents that can act on telemetry data, offering governance, context, and memory features to automate root‑cause analysis and operational insights.
 
 **Areas:** Observability · Logs · Telemetry · Telemetry Pipeline · Log Management · Artificial Intelligence · SRE · OpenTelemetry · DevOps
 
@@ -72,7 +72,7 @@ Mezmo is an observability platform for logs and telemetry pipelines. Its API cov
 
 Everything profiled for Mezmo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mezmo/](https://apis.io/providers/mezmo/)** — or go straight to one of the APIs or properties below.
 
-### APIs (51)
+### APIs (50)
 
 - [Mezmo Agent (logdna-agent-v2)](https://apis.io/apis/mezmo/mezmo-agent/) — Open-source Rust log collection agent (logdna-agent-v2). Tails files, journald, and Kubernetes pod logs and ships to Mezmo's ingestion endpoint. MIT-licensed.
 - [AURA Agent Framework](https://apis.io/apis/mezmo/mezmo-aura/) — Mezmo's open-source agentic orchestration framework. Apache 2.0 Rust framework for composing AI agents from declarative TOML config, with MCP tool…
@@ -83,7 +83,6 @@ Everything profiled for Mezmo is published on APIs.io rather than in this reposi
 - [Mezmo Exclusions API](https://apis.io/apis/mezmo/mezmo-exclusions-api/) — The Exclusions API from Mezmo — 2 operation(s) for exclusions.
 - [Mezmo Export API](https://apis.io/apis/mezmo/mezmo-export-api/) — Historical log export
 - [Mezmo Heartbeats API](https://apis.io/apis/mezmo/mezmo-heartbeats-api/) — The Heartbeats API from Mezmo — 1 operation(s) for heartbeats.
-- [Mezmo Logs API](https://apis.io/apis/mezmo/mezmo-logs-api/) — Log line ingestion
 - [Mezmo Metrics API](https://apis.io/apis/mezmo/mezmo-metrics-api/) — The Metrics API from Mezmo — 1 operation(s) for metrics.
 - [Mezmo Pipelines API](https://apis.io/apis/mezmo/mezmo-pipelines-api/) — The Pipelines API from Mezmo — 3 operation(s) for pipelines.
 - [Mezmo PresetAlerts API](https://apis.io/apis/mezmo/mezmo-presetalerts-api/) — Preset alert configuration
@@ -130,6 +129,12 @@ Everything profiled for Mezmo is published on APIs.io rather than in this reposi
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Mezmo Webhooks](https://apis.io/asyncapis/mezmo/mezmo-webhooks/)
+
 #### MCP servers (2)
 
 Model Context Protocol servers that expose the API to agents.
@@ -143,25 +148,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Mezmo Agentic Access](https://apis.io/agentic-access/mezmo/mezmo-agentic-access/)
 
-#### JSON Schema (15)
+#### JSON Schema (48)
 
 The data models the API reads and writes.
 
+- [Access Token](https://apis.io/schemas/mezmo/mezmo-accesstoken/)
+- [Account](https://apis.io/schemas/mezmo/mezmo-account/)
+- [Account](https://apis.io/schemas/mezmo/mezmo-account-create-request/)
+- [accountId](https://apis.io/schemas/mezmo/mezmo-account-id/)
+- [Account Owner](https://apis.io/schemas/mezmo/mezmo-account-owner/)
+- [AI Investigation](https://apis.io/schemas/mezmo/mezmo-ai-investigation/)
+- [archivingConfigRequest](https://apis.io/schemas/mezmo/mezmo-archiving-config-request/)
+- [Account](https://apis.io/schemas/mezmo/mezmo-auth-account/)
+- [Role](https://apis.io/schemas/mezmo/mezmo-auth-role/)
+- [boardRequest](https://apis.io/schemas/mezmo/mezmo-board-request/)
+- [categoryName](https://apis.io/schemas/mezmo/mezmo-category-name/)
+- [configRequest](https://apis.io/schemas/mezmo/mezmo-config-request/)
 - [EdgeClient](https://apis.io/schemas/mezmo/mezmo-edge-client/)
+- [enterprisePut](https://apis.io/schemas/mezmo/mezmo-enterprise-put/)
+- [enterpriseResource](https://apis.io/schemas/mezmo/mezmo-enterprise-resource/)
 - [ExclusionRule](https://apis.io/schemas/mezmo/mezmo-exclusion-rule/)
 - [ExportPage](https://apis.io/schemas/mezmo/mezmo-export-page/)
+- [groupsRequest](https://apis.io/schemas/mezmo/mezmo-groups-request/)
 - [Heartbeat](https://apis.io/schemas/mezmo/mezmo-heartbeat/)
+- [indexRateAlertConfigResponse](https://apis.io/schemas/mezmo/mezmo-index-rate-alert-config-response/)
 - [IngestAck](https://apis.io/schemas/mezmo/mezmo-ingest-ack/)
 - [IngestBatch](https://apis.io/schemas/mezmo/mezmo-ingest-batch/)
 - [IngestionStatus](https://apis.io/schemas/mezmo/mezmo-ingestion-status/)
-- [Mezmo Log Line](https://apis.io/schemas/mezmo/mezmo-log-line/)
-- [Mezmo Pipeline](https://apis.io/schemas/mezmo/mezmo-pipeline/)
-- [PipelineInput](https://apis.io/schemas/mezmo/mezmo-pipeline-input/)
-- [PipelineNodeInput](https://apis.io/schemas/mezmo/mezmo-pipeline-node-input/)
-- [PresetAlert](https://apis.io/schemas/mezmo/mezmo-preset-alert/)
-- [PresetAlertInput](https://apis.io/schemas/mezmo/mezmo-preset-alert-input/)
-- [Profile](https://apis.io/schemas/mezmo/mezmo-profile/)
-- [SampleRequest](https://apis.io/schemas/mezmo/mezmo-sample-request/)
+- [ingestlines](https://apis.io/schemas/mezmo/mezmo-ingestlines/)
+- [keyResource](https://apis.io/schemas/mezmo/mezmo-key-resource/)
+- …and 23 more published on APIs.io
 
 #### JSON-LD (1)
 
